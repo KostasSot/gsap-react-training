@@ -1,16 +1,43 @@
-# React + Vite
+# Modern Cocktail Website with GSAP & React
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern, high-performance React website featuring advanced animations using **GSAP** (GreenSock Animation Platform). This project demonstrates the use of ScrollTrigger, complex timelines, and text splitting effects for a highly interactive user experience.
 
-Currently, two official plugins are available:
+## 🚀 Tech Stack
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+* **Framework:** [React](https://react.dev/) (via [Vite](https://vitejs.dev/))
+* **Animation:** [GSAP](https://gsap.com/)
+* **GSAP Helpers:** `@gsap/react` hook
+* **Text Effects:** `split-type` (Free alternative to SplitText)
+* **Styling:** CSS / Tailwind (inferred from class names)
 
-## React Compiler
+## 📦 Prerequisites
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Ensure you have the following installed on your machine:
+* [Node.js](https://nodejs.org/) (v16 or higher recommended)
+* npm (comes with Node.js)
 
-## Expanding the ESLint configuration
+## 🛠️ Installation
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+1.  **Clone the repository**
+    ```bash
+    git clone [https://github.com/your-username/your-project-name.git](https://github.com/your-username/your-project-name.git)
+    cd your-project-name
+    ```
+
+2.  **Install Dependencies**
+    Run the following command to install all required packages (React, GSAP, etc.):
+    ```bash
+    npm install
+    ```
+
+    > **Note:** If you are building this from scratch, ensure you install the specific animation libraries used in this project:
+    > ```bash
+    > npm install gsap @gsap/react split-type
+    > ```
+
+## 🏃‍♂️ Running the Project
+
+Start the development server:
+
+```bash
+npm run dev
